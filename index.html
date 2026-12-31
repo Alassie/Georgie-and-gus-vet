@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Georgie and Gus</title>
+<style>
+:root{color-scheme:light dark;--bg:#e8eef0;--ink:#1d2b33;--a:#f2c14e;--b:#8fb8a8}
+@media (prefers-color-scheme:dark){:root{--bg:#17232a;--ink:#eef3f4;--a:#8a6a14;--b:#3d665a}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 Georgia,serif}
+main{max-width:46rem;margin:auto;padding:1.5rem}
+h1{font-size:clamp(2.5rem,11vw,4.5rem);line-height:1.05;margin:1rem 0 2rem}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem}
+section{background:var(--a);border-radius:10rem 10rem 1rem 1rem;padding:1rem;text-align:center}
+section+section{background:var(--b)}
+img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:9rem 9rem .5rem .5rem}
+h2{margin:.5rem 0 0;font-size:2rem}
+article{margin-top:2.5rem}details{border-top:1px solid;padding:.6rem 0}summary{cursor:pointer;font-weight:bold}
+</style>
+</head>
+<body>
+<main>
+<h1>Georgie and Gus</h1>
+<div class="cats">
+<section>
+<img src="georgie.jpg" alt="Georgie">
+<h2>Georgie</h2>
+<p>Write a few lines about Georgie here: favorite spot, favorite snack, worst habit.</p>
+</section>
+<section>
+<img src="gus.jpg" alt="Gus">
+<h2>Gus</h2>
+<p>Write a few lines about Gus here: favorite spot, favorite snack, worst habit.</p>
+</section>
+</div>
+<article>
+<h2>Gus’s health history</h2>
+<details open><summary>Urgent: December 31, 2026</summary><ul><li>Hadn’t eaten kibble overnight. Readily ate a Costco / Purina kibble mix.</li><li>Vomited clear liquid tinted pink, with foam.</li><li><strong>Bloody diarrhea (sample taken).</strong></li><li>Tasted wet food, possibly not eating more because he’d eaten kibble not long before.</li><li>Playful; walked all over us in bed for 3 hours to wake us up. Later lay under the bed.</li></ul></details>
+<details><summary>Recent days</summary><ul><li>12/9: Burping; vomited thick mucus plus hair.</li><li>12/? (date uncertain): Burping.</li><li>12/29: Cat sitter found a hairball.</li><li>12/29: Back from our trip. He hadn’t been eating his kibble. A bit more clingy but normal and playful. Good wet food appetite.</li><li>12/30: Hiding under the bed, otherwise normal. Maybe a bit more clingy. Good wet food appetite. We thought he was eating kibble as usual.</li><li>Date unknown: Started having 2–3 bowel movements a day.</li></ul></details>
+<details><summary>To raise with the vet</summary><ul><li>Consider ultrasound, blood pressure and FIV test.</li><li>Bitten on 7/11 by our FIV-positive cat.</li><li>Follow up on urine protein: 3 urine samples, blood pressure, urine protein:creatinine ratio.</li><li>Unfinished note: “Don’t use topical pain med that”</li></ul></details>
+<details><summary>Vet visit, 10/26/26 (South Davis)</summary><ul><li>Reasons: eyelid tear recheck, FIV test, bloodwork for vomiting and restlessness, arthritis (x-rays, “gimp run”, Solensia shot), GI issues (weight loss, less interest in food).</li><li>History: more restless; occasional mild limp when starting to run (suspected arthritis, x-ray showed some in elbow); some weight loss (possibly anxiety while we were away for work); less interest in wet food; occasional vomiting over the past year. Unwell for a few days two weeks before (more lethargic, vomited bile). Bitten by our FIV-positive cat around 100 days before.</li><li>Arthritis should be treated. Solensia shot given; could also consider Adequan.</li><li>Monitor GI issues; could try changing food.</li><li>Get 3 urine samples and blood pressure to follow up on urine protein.</li></ul></details>
+<details><summary>Bloodwork results</summary><ul><li>Mildly low reticulocyte hemoglobin, neutrophils and monocytes; likely not a medical concern.</li><li>Chemistry panel good: kidney, pancreas, liver, blood sugar, protein, heart stretch/strain and electrolytes.</li><li>Persistent mild protein in urine. Not too concerning; could check blood pressure and urine protein:creatinine ratio. If concerned, consider ultrasound.</li></ul></details>
+<details><summary>Earlier history</summary><ul><li>4/26: Vomited undigested food.</li><li>5/8: Vet, South Davis. Annual exam and bloodwork. Heart stretch test totally normal; thyroid result pending at the time.</li><li>6/22: Vet, South Davis. Asthma x-rays showed no change to lungs, but arthritis in shoulder.</li><li>7/11: Bitten by our FIV-positive cat.</li><li>9/24: Wet food went from once to twice a day.</li><li>10/13: Unwell for a few days (more lethargic, vomited bile).</li><li>About 10/26: Developed bad cat acne. Plastic from cat feeder? Food allergy? Immunocompromised?</li></ul></details>
+</article>
+</main>
+</body>
+</html>
